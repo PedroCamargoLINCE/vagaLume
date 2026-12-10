@@ -1,0 +1,56 @@
+name: Workday (own computer)
+
+# Since 2026-11-18 most Workday servers answer "429 Too Many Requests" to GitHub's machines, so the daily
+# run gets a few hundred Workday roles instead of about 9,000. A home connection is usually not refused:
+# this workflow reads only Workday, on a computer of yours registered as a self-hosted runner, and saves
+# the result like the daily run. It does nothing until the repository variable WORKDAY_RUNNER is
+# "self-hosted" (then the daily run also leaves Workday out). See .github/GUIDE.md, "Workday from your
+# own computer".
+#
+# Only scheduled or started by hand: never by a pull request, so code from a fork can't run on your computer.
+
+on:
+  schedule:
+    - cron: "17 15 * * *"  # 15:17 UTC = 12:17 in Brasília, after the daily run
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar             # never at the same time as the daily run (both edit the database)
+  cancel-in-progress: false
+
+jobs:
+  workday:
+    if: vars.WORKDAY_RUNNER == 'self-hosted'
+    runs-on: self-hosted
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash          # on Windows: the Git Bash that comes with Git for Windows
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install --quiet .
+
+      - name: Read Workday
+        run: python -m radar --only workday --no-notify
+
+      - name: Commit database and website data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/opportunities.jsonl data/page_hashes.jsonl docs/data.json docs/stats.json docs/feed.xml docs/feed-brasil.xml
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Workday run $(date -u +%Y-%m-%d)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

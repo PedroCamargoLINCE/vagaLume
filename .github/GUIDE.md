@@ -668,6 +668,28 @@ answer. A free outside scheduler can start the workflow every 15 minutes instead
 The schedule in the workflow stays as a fallback. Each run takes about 15
 seconds and only commits when the list changed.
 
+### Workday from your own computer
+
+Since 2026-11-18 most Workday servers answer "429 Too Many Requests" to GitHub's machines, so the
+daily run gets a few hundred Workday roles instead of about 9,000 (Airbus, Thales, Santander, P&G,
+Citi...). A home connection is usually not refused. `.github/workflows/workday.yml` reads only Workday
+on a computer of yours and saves the result like the daily run:
+
+1. **Check your connection.** On that computer, in PowerShell (Windows):
+   `Invoke-WebRequest -Method Post -ContentType 'application/json' -Body '{"appliedFacets":{},"limit":1,"offset":0,"searchText":""}' -Uri https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs | Select-Object StatusCode`
+   (Linux or macOS: `curl -s -o /dev/null -w "%{http_code}" -X POST -H "Content-Type: application/json" -d '{"appliedFacets":{},"limit":1,"offset":0,"searchText":""}' https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs`).
+   **200** means Workday answers you; an error with **429** means your connection is refused too, and
+   the rest of these steps won't help.
+2. **Register the computer as a runner:** on GitHub, **Settings → Actions → Runners → New self-hosted
+   runner**, pick its system and follow the commands shown there (download, `config`, then install it as
+   a service so it starts with the computer). On Windows it also needs Git for Windows (for Git Bash).
+3. **Turn it on:** **Settings → Secrets and variables → Actions → Variables → New repository variable**:
+   `WORKDAY_RUNNER` = `self-hosted`. From then on the daily run leaves Workday out and this workflow
+   reads it at 12:17 (Brasília) when the computer is on; it also has a "Run workflow" button.
+
+The workflow only starts on its schedule or by hand, never from a pull request, so code from a fork
+can't run on your computer. To go back, delete the variable.
+
 **Visit counts** (optional). `GOATCOUNTER` near the top of `docs/index.html` is
 the name of a free [GoatCounter](https://www.goatcounter.com) site
 (`https://<name>.goatcounter.com`): it counts page views and a few actions by

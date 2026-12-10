@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import logging
 import os
 import sqlite3
@@ -148,6 +149,16 @@ def collect(names: list[str], config: dict[str, Any], conn: sqlite3.Connection, 
     return outcomes
 
 
+def earlier_health(data_json: Path, ran: set[str]) -> list[report.SourceHealth]:
+    """The health of the sources that didn't run this time, as the last data.json had it."""
+    try:
+        sources = json.loads(data_json.read_text(encoding="utf-8")).get("sources") or []
+    except (OSError, ValueError):
+        return []
+    return [report.SourceHealth(name=s["name"], status=s.get("status", "ok"), items=int(s.get("items") or 0), errors=list(s.get("problems") or []))
+            for s in sources if s.get("name") in SOURCES and s["name"] not in ran]
+
+
 def dedupe(items: list[Opportunity]) -> list[Opportunity]:
     """Same URL from two sources (e.g. Greenhouse and a GitHub list) -> keep the first."""
     unique: dict[str, Opportunity] = {}
@@ -168,6 +179,7 @@ def apply_status_file(conn: sqlite3.Connection, statuses: dict[str, str]) -> Non
 
 def run(
     only: list[str] | None = None,
+    skip: list[str] | None = None,
     db_path: Path = DB_PATH,
     site_dir: Path = SITE_DIR,
     send: bool = True,
@@ -182,7 +194,7 @@ def run(
     # 1. Collect from every source.
     collected: dict[str, list[Opportunity]] = {}
     health: list[report.SourceHealth] = []
-    names = [name for name in SOURCES if not only or name in only]
+    names = [name for name in SOURCES if (not only or name in only) and name not in (skip or [])]
     outcomes = collect(names, config, conn, today)
     for name in names:  # in the SOURCES order, whatever finished first (dedupe keeps the first copy)
         collected[name], source_health = outcomes[name]
@@ -220,6 +232,10 @@ def run(
 
     # 4. Reports, website data and notifications.
     everything = db.load_all(conn)
+    if only or skip:
+        # The sources that didn't run keep their last line in the site's Sources table (Workday runs on its own
+        # computer: .github/workflows/workday.yml).
+        health = earlier_health(Path(site_dir) / "data.json", {h.name for h in health}) + health
     data = report.build(everything, health, today, labeled_by)
     digest_settings = config.get("digest") or {}
     site.write_data(everything, health, today, labeled_by, site_dir, digest.subscribe_links(digest_settings), config.get("programs"))
@@ -269,6 +285,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("command", nargs="?", default="run", choices=["run", "status", "check-config", "discover"])
     parser.add_argument("args", nargs="*", help="for status: <id> <new|seen|applied|ignored>")
     parser.add_argument("--only", help="comma-separated source names, e.g. gupy,programs")
+    parser.add_argument("--skip", help="comma-separated source names to leave out, e.g. workday")
     parser.add_argument("--no-notify", action="store_true", help="don't send Telegram/email")
     options = parser.parse_args(argv)
 
@@ -290,11 +307,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     only = [name.strip() for name in options.only.split(",")] if options.only else None
-    if only:
-        unknown = set(only) - set(SOURCES)
-        if unknown:
-            parser.error(f"unknown source(s): {', '.join(sorted(unknown))}; choose from {', '.join(SOURCES)}")
-    data = run(only=only, send=not options.no_notify)
+    skip = [name.strip() for name in options.skip.split(",") if name.strip()] if options.skip else None
+    unknown = (set(only or []) | set(skip or [])) - set(SOURCES)
+    if unknown:
+        parser.error(f"unknown source(s): {', '.join(sorted(unknown))}; choose from {', '.join(SOURCES)}")
+    data = run(only=only, skip=skip, send=not options.no_notify)
     print(f"\nDone: {data.total_open} open, {data.new_total} new. Website data in {SITE_DIR}/")
     if _stragglers:
         # Everything is saved; don't wait for the sources left behind (Python would, for hours).

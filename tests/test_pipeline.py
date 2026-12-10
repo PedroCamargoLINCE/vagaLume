@@ -274,3 +274,29 @@ def test_a_stuck_source_is_left_behind(monkeypatch):
     assert outcomes["stuck"][0] == [] and outcomes["stuck"][1].status == "failed"
     assert "did not finish" in outcomes["stuck"][1].errors[0]
     assert len(outcomes["quick"][0]) == 1 and main._stragglers == ["stuck"]
+
+
+def test_a_partial_run_keeps_the_other_sources_in_the_table(tmp_path, monkeypatch):
+    """Workday may run on its own computer (--only workday): the Sources table keeps the others' last line."""
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    (tmp_path / "data.json").write_text(json.dumps({"sources": [
+        {"name": "gupy", "status": "ok", "items": 3000, "problems": []},
+        {"name": "workday", "status": "partial", "items": 300, "problems": ["Santander: 429"]},
+    ]}), encoding="utf-8")
+
+    def workday_source(config, conn, today):
+        return SourceResult(items=[make(title="Engineering Intern", url="https://e.com/wd")], checked=1)
+
+    monkeypatch.setattr(main, "SOURCES", {"gupy": workday_source, "workday": workday_source})
+    monkeypatch.setattr(main, "load_config", lambda: {"status": {}})
+    data = main.run(only=["workday"], db_path=tmp_path / "radar.db", site_dir=tmp_path, send=False)
+    table = {s["name"]: s for s in json.loads((tmp_path / "data.json").read_text())["sources"]}
+    assert table["gupy"]["items"] == 3000 and table["workday"]["status"] == "ok"
+    assert [h.name for h in data.health] == ["gupy", "workday"]
+
+
+def test_an_unknown_source_to_skip_is_refused():
+    import pytest
+
+    with pytest.raises(SystemExit):
+        main.main(["--skip", "nonexistent-source"])

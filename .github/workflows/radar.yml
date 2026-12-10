@@ -59,7 +59,9 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
           RADAR_REPORT_URL: ${{ vars.RADAR_REPORT_URL }}
-        run: python -m radar
+        # With the repository variable WORKDAY_RUNNER set to "self-hosted", Workday runs on your own computer
+        # instead (.github/workflows/workday.yml): GitHub's machines are refused by most Workday servers.
+        run: python -m radar ${{ vars.WORKDAY_RUNNER == 'self-hosted' && '--skip workday' || '' }}
 
       - name: Update the star chart in the README
         # GitHub keeps its own copy of outside images in a README for a day or more, so a chart

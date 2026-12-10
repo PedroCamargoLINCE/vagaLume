@@ -143,3 +143,18 @@ def test_gupy_closed_jobs_and_dead_company_pages_close_the_role(monkeypatch):
     assert details.reader_for("https://www.tesla.com/careers/1", "github_lists") is None  # it blocks bots: no answer
     with _pytest.raises(details.JobGone):
         details._page_or_gone("https://careers.hydro.com/job/1")
+
+
+def test_a_source_that_refuses_its_pages_waits_for_the_next_day(monkeypatch, tmp_path):
+    """From 2026-11-18 Workday answered 429 to nearly everything: each page waited a minute, for hours."""
+    asked = []
+
+    def refused(url):
+        asked.append(url)
+        raise RuntimeError(f"429 Too Many Requests from {url}")
+
+    monkeypatch.setattr(details, "get_text", refused)
+    monkeypatch.setattr(details, "WORKERS", 1)
+    roles = [Opportunity(title="Estágio", org="X", source="iel", url=f"https://carreiras.iel.org.br/MG/vaga/estagio/{n}/x") for n in range(30)]
+    assert details.enrich(roles, db.connect(tmp_path / "radar.db"), "2026-12-10") == {}
+    assert len(asked) == details.REFUSALS_PER_SOURCE  # the other 25 pages aren't asked today

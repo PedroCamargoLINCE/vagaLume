@@ -27,7 +27,9 @@ from __future__ import annotations
 
 import logging
 import re
+import threading
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from typing import Any, Iterator
@@ -46,6 +48,12 @@ NAME = "workday"
 BRAZIL_ID = "1a29bb1357b240ab99a2fa755cc87c0e"  # Workday's id for Brazil, the same on every site
 PAGE_SIZE = 20  # Workday refuses bigger pages
 RATE_LIMIT_PAUSE_SECONDS = 180  # before trying again the sites that answered 429 (a minute was not enough for Accenture)
+# Since 2026-11-18 most Workday servers answer 429 to GitHub's machines. Each refused request waits up to a
+# minute before giving up (radar/http.py), so the source must stop by itself instead of running for hours:
+BUDGET_SECONDS = 30 * 60  # the whole source; sites not finished by then are tried again the next day
+RETRY_AT_MOST = 5  # the second try for 429s is for one or two moody sites, not for a block
+PER_HOST = 4  # sites asked at once on the same Workday server (wd1, wd3, wd5...), which share a rate limit
+HOST_REFUSALS = 3  # a server that refused this many sites is refusing all of them today: skip its other sites
 MAX_PAGES = 15
 MAX_PAGES_GLOBAL = 40  # Airbus has ~600 student jobs
 STUDENT_TYPE = re.compile(r"intern|estagi|apprenti|aprendiz|trainee|student|co-?op|praktik|stagi|\bstage\b|alternan"
@@ -184,6 +192,7 @@ def fetch_site(site: dict[str, Any]) -> tuple[list[Opportunity], int]:
     requests_made = 1
     total = 0
     for page in range(MAX_PAGES):
+        _check_time()
         data = post_json(url, {"appliedFacets": applied, "limit": PAGE_SIZE, "offset": page * PAGE_SIZE, "searchText": ""})
         requests_made += 1
         items.extend(parse(data, site, student_facet))
@@ -203,6 +212,7 @@ def _pages(url: str, applied: dict[str, list[str]], search: str, site: dict[str,
     items: list[Opportunity] = []
     total = 0
     for page in range(MAX_PAGES_GLOBAL):
+        _check_time()
         data = post_json(url, {"appliedFacets": applied, "limit": PAGE_SIZE, "offset": page * PAGE_SIZE, "searchText": search})
         for opp in parse(data, site, student_facet, brazil=False):
             # "Toulouse Area" alone doesn't say the country; the country filter we used does.
@@ -233,6 +243,8 @@ def _fill_places(items: list[Opportunity], site: dict[str, Any]) -> int:
     which does ("Massy", country France). Returns how many pages were read."""
     unknown = [o for o in items if classify_regions(o.location, o.remote) == ["unknown"]][:MAX_DETAILS]
     for opp in unknown:
+        if time.monotonic() > _deadline:
+            break  # keep the roles found; their place stays as the list gave it
         path = opp.url.split(f"/{site['site']}", 1)[-1]
         try:
             info = get_json(f"{base_url(site)}/wday/cxs/{site['tenant']}/{site['site']}{path}").get("jobPostingInfo") or {}
@@ -265,6 +277,7 @@ def _fetch_site_global(site: dict[str, Any]) -> tuple[list[Opportunity], int]:
             return items, made + 2
         items, made = [], 2
         for country_id, country in countries:
+            _check_time()
             found, pages = _pages(url, {**facets, parameter: [country_id]}, "", site, True, country)
             items += found
             made += pages
@@ -284,28 +297,60 @@ def _fetch_site_global(site: dict[str, Any]) -> tuple[list[Opportunity], int]:
     return items, made
 
 
+class OutOfTime(Exception):
+    """The source's time is up: this site is left for the next day."""
+
+
+_deadline = float("inf")  # time.monotonic() when the source's BUDGET_SECONDS run out (set by fetch)
+
+
+def _check_time() -> None:
+    if time.monotonic() > _deadline:
+        raise OutOfTime(f"not finished within {BUDGET_SECONDS // 60} minutes; tried again tomorrow")
+
+
 def fetch(config: dict[str, Any]) -> SourceResult:
-    """Every site, 8 at a time (each site is a different company's server, asked one request at a time)."""
+    """Every site, 8 at a time (each site is a different company's server, asked one request at a time),
+    at most PER_HOST at a time on one Workday server, and BUDGET_SECONDS for all of them."""
+    global _deadline
+    _deadline = time.monotonic() + BUDGET_SECONDS
     result = SourceResult()
     sites = [(s, fetch_site) for s in config.get("companies", {}).get("workday_brazil") or []]
     sites += [(s, fetch_site_global) for s in config.get("companies", {}).get("workday_global") or []]
+    hosts: dict[int, threading.Semaphore] = {}
+    refusals: Counter[int] = Counter()
+    lock = threading.Lock()
 
     def run(job: tuple[dict[str, Any], Any]) -> tuple[dict[str, Any], Any]:
         site, fetch_one = job
-        try:
-            return site, fetch_one(site)
-        except Exception as error:  # noqa: BLE001
-            return site, error
+        host = int(site.get("wd", 1))
+        with lock:
+            gate = hosts.setdefault(host, threading.Semaphore(PER_HOST))
+        with gate:
+            try:
+                _check_time()
+                if refusals[host] >= HOST_REFUSALS:
+                    raise OutOfTime(f"skipped: wd{host} refused {refusals[host]} sites with 429 today")
+                return site, fetch_one(site)
+            except Exception as error:  # noqa: BLE001
+                if "429" in str(error) and not isinstance(error, OutOfTime):
+                    with lock:
+                        refusals[host] += 1
+                return site, error
 
     with ThreadPoolExecutor(max_workers=8) as pool:
         outcomes = list(pool.map(run, sites))  # map keeps the config order
     # Some sites (Accenture, Salesforce) answer "429 Too Many Requests" on and off, even to a first
-    # request: once the others are done, try those again, one at a time.
-    slow = [i for i, (_, outcome) in enumerate(outcomes) if isinstance(outcome, Exception) and "429" in str(outcome)]
-    if slow:
+    # request: once the others are done, try those again, one at a time. Not when many did: that's a block,
+    # and trying each again would take hours (as from 2026-11-18 to 12-10, when no run finished).
+    slow = [i for i, (_, outcome) in enumerate(outcomes) if isinstance(outcome, Exception) and "429" in str(outcome)
+            and not isinstance(outcome, OutOfTime)]
+    blocked = any(count >= HOST_REFUSALS for count in refusals.values())
+    if slow and not blocked and len(slow) <= RETRY_AT_MOST and time.monotonic() + RATE_LIMIT_PAUSE_SECONDS < _deadline:
         time.sleep(RATE_LIMIT_PAUSE_SECONDS)
-    for i in slow:
-        outcomes[i] = run(sites[i])
+        refusals.clear()
+        for i in slow:
+            outcomes[i] = run(sites[i])
     for site, outcome in outcomes:
         if isinstance(outcome, Exception):
             result.checked += 1

@@ -21,6 +21,8 @@ import json
 import logging
 import re
 import sqlite3
+import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from typing import Any, Callable
@@ -45,6 +47,11 @@ BUDGET = {"github_lists": 1000, "workday": 700, "smartrecruiters": 300, "iel": 5
 # Sites whose job pages only show the pay in a real browser (radar/browser.py), about 7 s a page:
 # read one after the other, a few per run. Meta: "$7,313/month to $12,667/month + benefits".
 BROWSER_BUDGET = {"meta": 20}
+# Time for all the pages, and refusals ("429 Too Many Requests") a source may answer before its other pages
+# wait for the next day: each refused page waits up to a minute (radar/http.py), and from 2026-11-18 Workday
+# refused nearly every request from GitHub's machines.
+TIME_BUDGET_SECONDS = 15 * 60
+REFUSALS_PER_SOURCE = 5
 REREAD_DAYS = 30
 # The GitHub lists keep a role for days after the company takes it down: their pages are read again
 # every week, so a removed role (the page answers 404) leaves the site soon.
@@ -243,10 +250,17 @@ def enrich(items: list[Opportunity], conn: sqlite3.Connection, today: str) -> di
         due.sort(key=lambda o: o.id in checked)  # roles we have never seen first
         queue += due[:budget]
 
+    stop_at = time.monotonic() + TIME_BUDGET_SECONDS
+    refused: Counter[str] = Counter()
+
     def one(opp: Opportunity) -> tuple[Opportunity, str]:
+        if time.monotonic() > stop_at or refused[opp.source] >= REFUSALS_PER_SOURCE:
+            return opp, ""  # read another day
         try:
             return opp, "read" if read(opp) else ""
         except Exception as error:  # noqa: BLE001 - a page that fails is tried again next run
+            if "429" in str(error):
+                refused[opp.source] += 1
             if is_gone(opp.url, error):
                 return opp, "gone"
             log.debug("details %s: %s", opp.url, error)
@@ -286,5 +300,8 @@ def enrich(items: list[Opportunity], conn: sqlite3.Connection, today: str) -> di
                     done[source] = done.get(source, 0) + 1
         except Exception as error:  # noqa: BLE001 - no browser here: the other pages still count
             log.warning("Job pages in the browser (%s) failed: %s", source, error)
+    for source, count in refused.items():
+        if count >= REFUSALS_PER_SOURCE:
+            log.warning("Job pages of %s: %d refusals (429); the rest wait for the next run", source, count)
     log.info("Job pages read: %s", done or "none")
     return done

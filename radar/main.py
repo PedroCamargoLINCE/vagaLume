@@ -11,10 +11,12 @@ from __future__ import annotations
 
 import argparse
 import logging
+import os
 import sqlite3
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import TimeoutError as FuturesTimeout
 from datetime import date
 from pathlib import Path
 from typing import Any, Callable
@@ -114,17 +116,35 @@ NEEDS_DB = {"programs"}
 PARALLEL_SOURCES = 6
 
 
-def collect(names: list[str], config: dict[str, Any], conn: sqlite3.Connection, today: str) -> dict[str, tuple[list[Opportunity], report.SourceHealth]]:
+# A source still running after this long is left behind, so one stuck site never stops the whole run (from
+# 2026-11-18 to 12-10 Workday did, the workflow hit its time limit every day and the site wasn't updated).
+SOURCE_DEADLINE_SECONDS = 50 * 60
+_stragglers: list[str] = []  # sources left behind: the process exits without waiting for them (see main)
+
+
+def collect(names: list[str], config: dict[str, Any], conn: sqlite3.Connection, today: str,
+            deadline_seconds: float | None = None) -> dict[str, tuple[list[Opportunity], report.SourceHealth]]:
     """Run the sources side by side: each one asks a different site, one request at a time, so
-    together they take as long as the slowest (Workday, the program pages) instead of the sum."""
+    together they take as long as the slowest (Workday, the program pages) instead of the sum.
+    A source not done within SOURCE_DEADLINE_SECONDS counts as failed and its roles stay as they were."""
     outcomes: dict[str, tuple[list[Opportunity], report.SourceHealth]] = {}
-    with ThreadPoolExecutor(max_workers=PARALLEL_SOURCES) as pool:
-        running = {name: pool.submit(run_source, name, config, None, today) for name in names if name not in NEEDS_DB}
-        for name in names:
-            if name in NEEDS_DB:
-                outcomes[name] = run_source(name, config, conn, today)
-        for name, future in running.items():
-            outcomes[name] = future.result()
+    started = time.monotonic()
+    limit = SOURCE_DEADLINE_SECONDS if deadline_seconds is None else deadline_seconds
+    pool = ThreadPoolExecutor(max_workers=PARALLEL_SOURCES)
+    running = {name: pool.submit(run_source, name, config, None, today) for name in names if name not in NEEDS_DB}
+    for name in names:
+        if name in NEEDS_DB:
+            outcomes[name] = run_source(name, config, conn, today)
+    for name, future in running.items():
+        try:
+            outcomes[name] = future.result(timeout=max(0.0, limit - (time.monotonic() - started)))
+        except FuturesTimeout:
+            log.error("Source %s did not finish within %d minutes: left behind", name, limit // 60)
+            health = report.SourceHealth(name=name, status="failed", errors=[f"did not finish within {int(limit // 60)} minutes"])
+            health.seconds = time.monotonic() - started
+            outcomes[name] = ([], health)
+            _stragglers.append(name)
+    pool.shutdown(wait=not _stragglers, cancel_futures=True)
     return outcomes
 
 
@@ -276,6 +296,11 @@ def main(argv: list[str] | None = None) -> int:
             parser.error(f"unknown source(s): {', '.join(sorted(unknown))}; choose from {', '.join(SOURCES)}")
     data = run(only=only, send=not options.no_notify)
     print(f"\nDone: {data.total_open} open, {data.new_total} new. Website data in {SITE_DIR}/")
+    if _stragglers:
+        # Everything is saved; don't wait for the sources left behind (Python would, for hours).
+        print(f"Left behind: {', '.join(_stragglers)}", flush=True)
+        logging.shutdown()
+        os._exit(0)
     return 0
 
 

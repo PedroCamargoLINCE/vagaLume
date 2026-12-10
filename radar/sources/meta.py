@@ -3,11 +3,13 @@
 Meta has no public jobs API and answers plain HTTP requests with an empty
 page. So we open the internship search in a real browser (radar/browser.py)
 and catch the JSON the page downloads for its job list: a GraphQL response
-named "CareersJobSearchResultsV2DataQuery".
+named "CareersJobSearchResultsDataQuery" ("...ResultsV2DataQuery" until 2026-11; the
+version in the name comes and goes, the answer stays the same).
 """
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 from ..browser import render
@@ -17,12 +19,12 @@ from . import SourceResult
 NAME = "meta"
 SEARCH_URL = "https://www.metacareers.com/jobs?roles[0]=Internship"
 JOB_URL = "https://www.metacareers.com/jobs/{job_id}/"
-QUERY_NAME = "CareersJobSearchResultsV2DataQuery"
+QUERY_NAME = re.compile(r"CareersJobSearchResults(?:V\d+)?DataQuery")
 
 
 def is_job_list(url: str, post_data: str) -> bool:
     """The one network response we care about."""
-    return "/graphql" in url and QUERY_NAME in post_data
+    return "/graphql" in url and bool(QUERY_NAME.search(post_data))
 
 
 def parse(payload: dict[str, Any]) -> list[Opportunity]:

@@ -274,3 +274,22 @@ def test_workday_has_a_time_budget(monkeypatch):
     monkeypatch.setattr(workday, "fetch_site", lambda site: calls.append(site) or ([], 1))
     result = workday.fetch({"companies": {"workday_brazil": [{"tenant": "a", "wd": 5, "site": "x", "name": "A"}]}})
     assert calls == [] and "not finished within" in result.errors[0] and result.failed_orgs == {"A"}
+
+
+def test_workday_keeps_asking_a_server_that_answers_some_sites(monkeypatch):
+    """On 2026-12-10 wd5 answered 4 sites and refused others: its sites are all tried (within the budget)."""
+    calls = []
+
+    def moody(site):
+        calls.append(site["tenant"])
+        if site["tenant"] in ("t0", "t5"):
+            return [], 1
+        raise RuntimeError("429 Client Error: Too Many Requests")
+
+    monkeypatch.setattr(workday, "RATE_LIMIT_PAUSE_SECONDS", 0)
+    monkeypatch.setattr(workday, "PER_HOST", 1)
+    monkeypatch.setattr(workday, "fetch_site", moody)
+    sites = [{"tenant": f"t{n}", "wd": 5, "site": "x", "name": f"T{n}"} for n in range(8)]
+    result = workday.fetch({"companies": {"workday_brazil": sites}})
+    assert sorted(set(calls)) == [f"t{n}" for n in range(8)]
+    assert len(result.errors) == 6

@@ -53,7 +53,7 @@ RATE_LIMIT_PAUSE_SECONDS = 180  # before trying again the sites that answered 42
 BUDGET_SECONDS = 30 * 60  # the whole source; sites not finished by then are tried again the next day
 RETRY_AT_MOST = 5  # the second try for 429s is for one or two moody sites, not for a block
 PER_HOST = 4  # sites asked at once on the same Workday server (wd1, wd3, wd5...), which share a rate limit
-HOST_REFUSALS = 3  # a server that refused this many sites is refusing all of them today: skip its other sites
+HOST_REFUSALS = 3  # a server that refused this many sites and answered none is refusing all: skip its other sites
 MAX_PAGES = 15
 MAX_PAGES_GLOBAL = 40  # Airbus has ~600 student jobs
 STUDENT_TYPE = re.compile(r"intern|estagi|apprenti|aprendiz|trainee|student|co-?op|praktik|stagi|\bstage\b|alternan"
@@ -319,6 +319,7 @@ def fetch(config: dict[str, Any]) -> SourceResult:
     sites += [(s, fetch_site_global) for s in config.get("companies", {}).get("workday_global") or []]
     hosts: dict[int, threading.Semaphore] = {}
     refusals: Counter[int] = Counter()
+    answered: Counter[int] = Counter()  # sites a server did answer today: it isn't refusing everyone
     lock = threading.Lock()
 
     def run(job: tuple[dict[str, Any], Any]) -> tuple[dict[str, Any], Any]:
@@ -329,9 +330,12 @@ def fetch(config: dict[str, Any]) -> SourceResult:
         with gate:
             try:
                 _check_time()
-                if refusals[host] >= HOST_REFUSALS:
+                if refusals[host] >= HOST_REFUSALS and not answered[host]:
                     raise OutOfTime(f"skipped: wd{host} refused {refusals[host]} sites with 429 today")
-                return site, fetch_one(site)
+                outcome = fetch_one(site)
+                with lock:
+                    answered[host] += 1
+                return site, outcome
             except Exception as error:  # noqa: BLE001
                 if "429" in str(error) and not isinstance(error, OutOfTime):
                     with lock:
@@ -345,7 +349,7 @@ def fetch(config: dict[str, Any]) -> SourceResult:
     # and trying each again would take hours (as from 2026-11-18 to 12-10, when no run finished).
     slow = [i for i, (_, outcome) in enumerate(outcomes) if isinstance(outcome, Exception) and "429" in str(outcome)
             and not isinstance(outcome, OutOfTime)]
-    blocked = any(count >= HOST_REFUSALS for count in refusals.values())
+    blocked = any(count >= HOST_REFUSALS and not answered[host] for host, count in refusals.items())
     if slow and not blocked and len(slow) <= RETRY_AT_MOST and time.monotonic() + RATE_LIMIT_PAUSE_SECONDS < _deadline:
         time.sleep(RATE_LIMIT_PAUSE_SECONDS)
         refusals.clear()

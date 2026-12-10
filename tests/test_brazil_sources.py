@@ -249,3 +249,28 @@ def test_workday_tries_again_the_sites_that_answered_429(monkeypatch):
     result = workday.fetch({"companies": {"workday_brazil": sites}})
     assert calls.count("accenture") == 2 and calls.count("broken") == 1  # only a 429 is tried again
     assert result.errors == ["broken: 404 Client Error: Not Found"]
+
+
+def test_workday_stops_asking_a_server_that_refuses_everyone(monkeypatch):
+    """From 2026-11-18 most Workday servers answered 429 to GitHub's machines. Trying every site again, one
+    at a time after a pause, took hours and the daily run never finished: now a block is left for the next day."""
+    calls = []
+
+    def refused(site):
+        calls.append(site["tenant"])
+        raise RuntimeError("429 Client Error: Too Many Requests")
+
+    monkeypatch.setattr(workday, "RATE_LIMIT_PAUSE_SECONDS", 0)
+    monkeypatch.setattr(workday, "fetch_site", refused)
+    sites = [{"tenant": f"t{n}", "wd": 3, "site": "x", "name": f"T{n}"} for n in range(20)]
+    result = workday.fetch({"companies": {"workday_brazil": sites}})
+    assert len(calls) <= workday.HOST_REFUSALS + workday.PER_HOST - 1  # the server's other sites are skipped
+    assert len(result.errors) == 20 and result.failed_orgs == {f"T{n}" for n in range(20)}  # their roles stay open
+
+
+def test_workday_has_a_time_budget(monkeypatch):
+    calls = []
+    monkeypatch.setattr(workday, "BUDGET_SECONDS", -1)
+    monkeypatch.setattr(workday, "fetch_site", lambda site: calls.append(site) or ([], 1))
+    result = workday.fetch({"companies": {"workday_brazil": [{"tenant": "a", "wd": 5, "site": "x", "name": "A"}]}})
+    assert calls == [] and "not finished within" in result.errors[0] and result.failed_orgs == {"A"}

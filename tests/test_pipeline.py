@@ -253,3 +253,24 @@ def test_sources_run_side_by_side_in_the_listed_order(monkeypatch):
     assert list(outcomes) and set(outcomes) == {"slow", "programs", "fast"}
     assert seen == {"slow": (False, False), "programs": (True, True), "fast": (False, False)}
     assert clock.monotonic() - started < 0.6
+
+
+def test_a_stuck_source_is_left_behind(monkeypatch):
+    """A source that never finishes must not stop the others from being saved (2026-11-18 to 12-10)."""
+    import time as clock
+
+    def stuck(config, conn, today):
+        clock.sleep(1.5)
+        return SourceResult(items=[make(title="Late", url="https://e.com/late")], checked=1)
+
+    def quick(config, conn, today):
+        return SourceResult(items=[make(title="Quick Intern", url="https://e.com/q")], checked=1)
+
+    monkeypatch.setattr(main, "SOURCES", {"stuck": stuck, "quick": quick})
+    monkeypatch.setattr(main, "_stragglers", [])
+    started = clock.monotonic()
+    outcomes = main.collect(["stuck", "quick"], {}, db.connect(":memory:"), "2026-12-10", deadline_seconds=0.3)
+    assert clock.monotonic() - started < 1.2
+    assert outcomes["stuck"][0] == [] and outcomes["stuck"][1].status == "failed"
+    assert "did not finish" in outcomes["stuck"][1].errors[0]
+    assert len(outcomes["quick"][0]) == 1 and main._stragglers == ["stuck"]

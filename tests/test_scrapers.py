@@ -23,6 +23,7 @@ def test_meta_graphql_response():
 
 def test_meta_only_keeps_the_job_list_request():
     assert meta.is_job_list("https://www.metacareers.com/graphql", "fb_api_req_friendly_name=CareersJobSearchResultsV2DataQuery")
+    assert meta.is_job_list("https://www.metacareers.com/graphql", "fb_api_req_friendly_name=CareersJobSearchResultsDataQuery")  # since 2026-11
     assert not meta.is_job_list("https://www.metacareers.com/graphql", "fb_api_req_friendly_name=CareersJobSearchFiltersV3Query")
 
 

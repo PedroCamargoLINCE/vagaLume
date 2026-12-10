@@ -17,8 +17,8 @@
 
 greenhouse:
   # --- AI labs and AI companies ---
+  - {slug: aircallioinc, name: Aircall}                       # France, UK, Spain; moved from Lever (2026-12)
   - {slug: anthropic, name: Anthropic}
-  - {slug: xai, name: xAI}
   - {slug: scaleai, name: Scale AI}
   - {slug: togetherai, name: Together AI}
   - {slug: databricks, name: Databricks}
@@ -134,7 +134,6 @@ greenhouse:
   - {slug: rdstation, name: RD Station}
   - {slug: jusbrasil, name: Jusbrasil}
   - {slug: abinbev, name: AB InBev (Ambev, Campinas)}
-  - {slug: thoughtworks, name: Thoughtworks}
   - {slug: ifoodcarreiras, name: iFood}      # checked 2026-10-15: 55 jobs, 49 in Brazil
   # - {slug: mercadolivre, name: Mercado Livre} # not on these ATSs
   # - {slug: picpay, name: PicPay}              # not on these ATSs (uses Gupy)
@@ -169,7 +168,6 @@ greenhouse:
   - {slug: tenstorrentuniversity, name: Tenstorrent (university)}  # 12: US, Canada, Poland
   - {slug: asteraearlycareer2027, name: Astera Labs (early career)}  # 74: US, Canada
   - {slug: cabify, name: Cabify}                              # Spain, Colombia
-  - {slug: getyourguide, name: GetYourGuide}                  # Switzerland
   - {slug: dataiku, name: Dataiku}                            # France
   - {slug: andurilindustries, name: Anduril}
   - {slug: ripple, name: Ripple}
@@ -185,13 +183,11 @@ lever:
   - {slug: ciandt, name: CI&T}
   - {slug: neon, name: Neon (banco)}
   - {slug: dlocal, name: dLocal}
-  - {slug: cloudwalk, name: CloudWalk}   # empty on 2026-10-09, but a real board
   - {slug: tractian, name: Tractian}     # empty on 2026-10-09, but a real board
   - {slug: toptal, name: Toptal}
 
   # --- Abroad (checked 2026-10-15; student roles today) ---
   - {slug: ninjavan, name: Ninja Van}                         # 21: Malaysia
-  - {slug: aircall, name: Aircall}                            # 11: France, UK, Spain
   - {slug: ekimetrics, name: Ekimetrics}                      # 8: France, Hong Kong, China, UK
   - {slug: theodo, name: Theodo}                              # 8: France ("... - Stage Paris")
   - {slug: eqbank, name: EQ Bank}                             # 23: Canada
@@ -209,11 +205,12 @@ lever:
   - {slug: mobileye, name: Mobileye, eu: true}                # 2: Israel
 ashby:
   # --- AI labs and AI companies ---
+  - {slug: thoughtworks, name: Thoughtworks}                 # moved from Greenhouse (2026-12)
+  - {slug: getyourguide, name: GetYourGuide}                 # Switzerland; moved from Greenhouse (2026-12)
   - {slug: openai, name: OpenAI}
   - {slug: cohere, name: Cohere}
   - {slug: perplexity, name: Perplexity}
   - {slug: thinkingmachines, name: Thinking Machines Lab}
-  - {slug: cursor, name: Cursor (Anysphere)}
   - {slug: Crusoe, name: Crusoe}
   - {slug: elevenlabs, name: ElevenLabs}
   - {slug: harvey, name: Harvey}
@@ -559,7 +556,6 @@ quickin:
   - {slug: ge21cm, id: "67bcaa7aa37b420013a31195", name: GE21 Consultoria Mineral}  # 2
   - {slug: greentalents, id: "6384b4d8bb868b0016de0b15", name: Green Talents}  # 2
   - {slug: grupovelas, id: "61e84e91b40734001aae9c14", name: Grupo Velas}  # 2
-  - {slug: grupovicoabrasil, id: "66ed7dd819929900125bccdb", name: Grupo Vicoa Brasil}  # 2
   - {slug: hrtalents, id: "6524429aa85ff300131bc549", name: HR talents}  # 2
   - {slug: inoveben, id: "5c2aad8044ec1f4efb52e897", name: InoveBen RH}  # 2
   - {slug: ludwigpoloni, id: "6361165c9cfabb0013f470e1", name: "Instituto Ludwig & Poloni"}  # 2
@@ -630,7 +626,6 @@ quickin:
   - {slug: po2hc, id: "689e3d14f1640f0013d032c6", name: PO2 Human Capital}  # 1
   - {slug: prafesta, id: "69fc823ccf308e0013bfdee7", name: Prafesta Industria e Comercio de Embalagens LTDA}  # 1
   - {slug: prospecta-gott, id: "606faf6f8766380013fc7249", name: Prospecta - Gente o Tempo Todo}  # 1
-  - {slug: rainhalogistica, id: "69050ed0af70fe0013fc075c", name: Broker Rainha}  # 1
   - {slug: remopt, id: "6929963f2a75f100133241f4", name: REMOPT}  # 1
   - {slug: rhpontocom, id: "63a4aeae3e2edf001cdd5682", name: RH.com}  # 1
   - {slug: rptalentos, id: "6203f6917e6920001a0fd69b", name: RP Talentos e Estágios}  # 1

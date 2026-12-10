@@ -291,13 +291,14 @@ programs:
     warnings: ["PhD-level?"]
     notes: "1–2 week schools with travel support for selected students, mostly grad students; topics change every year"
 
-  - name: Tropical Probabilistic AI School
-    org: ProbAI / FGV EMAp (Rio de Janeiro)
-    url: https://tropical.probabilistic.ai/
-    area: ML
-    season: Dec–Feb
-    regions: [Brazil, LatAm]
-    notes: "the page still shows the 2024 edition, so a change probably means a new one"
+  # The site's HTTPS certificate doesn't match its name (since 2026-10-28):
+  # - name: Tropical Probabilistic AI School
+  #   org: ProbAI / FGV EMAp (Rio de Janeiro)
+  #   url: https://tropical.probabilistic.ai/
+  #   area: ML
+  #   season: Dec–Feb
+  #   regions: [Brazil, LatAm]
+  #   notes: "the page still shows the 2024 edition, so a change probably means a new one"
 
   - name: INPE Curso de Introdução à Astronomia e Astrofísica (CIAA)
     org: INPE (São José dos Campos)
@@ -323,11 +324,18 @@ programs:
     regions: [Brazil]
     notes: "applications usually Sep–Oct, start in February"
 
-  - name: Itaú programas de carreira (estágio, estágio de férias, trainee)
+  - name: Itaú Programa de Estágio
     org: Itaú Unibanco
-    url: https://carreiras.itau.com.br/programas
+    url: https://estagioitauunibanco.com.br/
     regions: [Brazil]
-    notes: "shows whether each program is open"
+    notes: "the program's own page: dates, areas and whether applications are open"
+
+  - name: Itaú Programa de Férias (estágio de férias)
+    org: Itaú Unibanco
+    url: https://carreiras.itau.com.br/programas-de-ferias
+    season: Dec–Feb
+    regions: [Brazil]
+    notes: "the summer programs (graduação, MBA, mestrado)"
 
   - name: Suzano Programa de Estágio
     org: Suzano

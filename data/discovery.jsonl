@@ -2370,9 +2370,9 @@
 {"brazil": 0, "checked": "2026-12-12", "jobs": 1, "platform": "ashby", "slug": "mangomint", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "maniac"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 2, "platform": "ashby", "slug": "manifest-law", "students": 0}
-{"brazil": 1, "checked": "2026-12-12", "jobs": 13, "name": "Manifest OS", "platform": "ashby", "slug": "manifest-os", "students": 0}
+{"brazil": 1, "checked": "2026-12-19", "jobs": 14, "name": "Manifest OS", "platform": "ashby", "slug": "manifest-os", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "manusai"}
-{"brazil": 1, "checked": "2026-12-12", "jobs": 29, "name": "Manychat, Inc", "platform": "ashby", "slug": "manychat", "students": 0}
+{"brazil": 1, "checked": "2026-12-19", "jobs": 30, "name": "Manychat, Inc", "platform": "ashby", "slug": "manychat", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 41, "platform": "ashby", "slug": "mapbox", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "maple"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 3, "platform": "ashby", "slug": "marble", "students": 0}
@@ -2533,7 +2533,7 @@
 {"brazil": 0, "checked": "2026-12-12", "jobs": 1, "platform": "ashby", "slug": "monad.foundation", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 10, "platform": "ashby", "slug": "monarchcrops", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 6, "platform": "ashby", "slug": "monarchmoney", "students": 0}
-{"brazil": 3, "checked": "2026-12-12", "jobs": 145, "name": "monday.com", "platform": "ashby", "slug": "monday.com", "students": 0}
+{"brazil": 4, "checked": "2026-12-19", "jobs": 161, "name": "monday.com", "platform": "ashby", "slug": "monday.com", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 3, "platform": "ashby", "slug": "mondoo", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 2, "platform": "ashby", "slug": "monei", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 13, "platform": "ashby", "slug": "monk", "students": 0}
@@ -2614,7 +2614,7 @@
 {"brazil": 0, "checked": "2026-12-12", "jobs": 4, "platform": "ashby", "slug": "navi", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 4, "platform": "ashby", "slug": "ncontracts", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 3, "platform": "ashby", "slug": "ndeavour", "students": 0}
-{"brazil": 1, "checked": "2026-12-12", "jobs": 48, "name": "Neara", "platform": "ashby", "slug": "neara", "students": 0}
+{"brazil": 1, "checked": "2026-12-19", "jobs": 49, "name": "Neara", "platform": "ashby", "slug": "neara", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "nebari"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 9, "platform": "ashby", "slug": "nebulock", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 15, "platform": "ashby", "slug": "nebuly", "students": 0}
@@ -2782,7 +2782,7 @@
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "olive"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 31, "platform": "ashby", "slug": "olix", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 7, "platform": "ashby", "slug": "ollama", "students": 0}
-{"brazil": 1, "checked": "2026-12-12", "jobs": 6, "name": "Olly Olly", "platform": "ashby", "slug": "olly-olly", "students": 0}
+{"brazil": 1, "checked": "2026-12-19", "jobs": 4, "name": "Olly Olly", "platform": "ashby", "slug": "olly-olly", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 7, "platform": "ashby", "slug": "omaze", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 2, "platform": "ashby", "slug": "omegga", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 8, "platform": "ashby", "slug": "omi", "students": 0}
@@ -2815,7 +2815,7 @@
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "open-ledger"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 38, "platform": "ashby", "slug": "openai-deployment-company", "students": 0}
 {"brazil": 0, "checked": "2026-12-10", "jobs": 11, "platform": "ashby", "slug": "openai-foundation", "students": 0}
-{"brazil": 1, "checked": "2026-12-12", "jobs": 32, "name": "OpenArt AI", "platform": "ashby", "slug": "openart", "students": 0}
+{"brazil": 1, "checked": "2026-12-19", "jobs": 30, "name": "OpenArt AI", "platform": "ashby", "slug": "openart", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "openblock"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 6, "platform": "ashby", "slug": "openclaw-foundation-inc", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 0, "platform": "ashby", "slug": "openevidence", "students": 0}
@@ -2976,7 +2976,7 @@
 {"brazil": 0, "checked": "2026-12-12", "jobs": 0, "platform": "ashby", "slug": "pearlyplan", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 4, "platform": "ashby", "slug": "pearmill", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 5, "platform": "ashby", "slug": "pearpop", "students": 0}
-{"brazil": 1, "checked": "2026-12-12", "jobs": 33, "name": "Pebl", "platform": "ashby", "slug": "pebl", "students": 0}
+{"brazil": 1, "checked": "2026-12-19", "jobs": 31, "name": "Pebl", "platform": "ashby", "slug": "pebl", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 36, "platform": "ashby", "slug": "peec", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 5, "platform": "ashby", "slug": "peek", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 16, "platform": "ashby", "slug": "pelico", "students": 0}
@@ -3525,7 +3525,7 @@
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "saturn"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 9, "platform": "ashby", "slug": "sauna.ai", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "sauron"}
-{"brazil": 1, "checked": "2026-12-12", "jobs": 38, "name": "Savvy", "platform": "ashby", "slug": "savvy", "students": 0}
+{"brazil": 0, "checked": "2026-12-19", "jobs": 39, "platform": "ashby", "slug": "savvy", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "savvyinsurance-trellis"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 12, "platform": "ashby", "slug": "savvymoney", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 8, "platform": "ashby", "slug": "sazabi", "students": 0}
@@ -3645,7 +3645,7 @@
 {"brazil": 0, "checked": "2026-12-12", "jobs": 22, "platform": "ashby", "slug": "sieve", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 1, "platform": "ashby", "slug": "sifflet", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 6, "platform": "ashby", "slug": "sift", "students": 0}
-{"brazil": 2, "checked": "2026-12-12", "jobs": 17, "name": "Sift Stack, Inc.", "platform": "ashby", "slug": "siftstack", "students": 0}
+{"brazil": 0, "checked": "2026-12-19", "jobs": 16, "platform": "ashby", "slug": "siftstack", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 1, "platform": "ashby", "slug": "siftwell-analytics", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 3, "platform": "ashby", "slug": "signal-ai", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 92, "platform": "ashby", "slug": "signalfire", "students": 0}

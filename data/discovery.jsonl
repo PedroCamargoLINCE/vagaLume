@@ -4136,7 +4136,7 @@
 {"brazil": 0, "checked": "2026-12-13", "jobs": 7, "platform": "ashby", "slug": "titan", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 12, "platform": "ashby", "slug": "titan-ai", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 10, "platform": "ashby", "slug": "titan-msp", "students": 0}
-{"brazil": 2, "checked": "2026-12-13", "jobs": 2, "name": "Tivita", "platform": "ashby", "slug": "tivita", "students": 0}
+{"brazil": 2, "checked": "2026-12-20", "jobs": 2, "name": "Tivita", "platform": "ashby", "slug": "tivita", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 4, "platform": "ashby", "slug": "tldr.tech", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 1, "platform": "ashby", "slug": "tldraw", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 1, "platform": "ashby", "slug": "togal-ai", "students": 0}
@@ -4483,7 +4483,7 @@
 {"checked": "2026-12-13", "gone": true, "platform": "ashby", "slug": "windmill"}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 7, "platform": "ashby", "slug": "windranger", "students": 0}
 {"checked": "2026-12-13", "gone": true, "platform": "ashby", "slug": "windsurf"}
-{"brazil": 4, "checked": "2026-12-13", "jobs": 8, "name": "Winona", "platform": "ashby", "slug": "winona", "students": 0}
+{"brazil": 3, "checked": "2026-12-20", "jobs": 7, "name": "Winona", "platform": "ashby", "slug": "winona", "students": 0}
 {"checked": "2026-12-13", "gone": true, "platform": "ashby", "slug": "wiremock"}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 9, "platform": "ashby", "slug": "wirescreen", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 23, "platform": "ashby", "slug": "wisdom-ai", "students": 0}
@@ -4610,7 +4610,7 @@
 {"brazil": 0, "checked": "2026-12-13", "jobs": 0, "platform": "greenhouse", "slug": "0verwatch", "students": 0}
 {"checked": "2026-12-13", "gone": true, "platform": "greenhouse", "slug": "0x"}
 {"checked": "2026-12-13", "gone": true, "platform": "greenhouse", "slug": "100thieves"}
-{"brazil": 1, "checked": "2026-12-13", "jobs": 9, "name": "Lume Deodorant", "platform": "greenhouse", "slug": "103644278", "students": 0}
+{"brazil": 1, "checked": "2026-12-20", "jobs": 8, "name": "Lume Deodorant", "platform": "greenhouse", "slug": "103644278", "students": 0}
 {"checked": "2026-12-13", "gone": true, "platform": "greenhouse", "slug": "1047games"}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 22, "platform": "greenhouse", "slug": "10alabs", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 7, "platform": "greenhouse", "slug": "10beauty", "students": 0}
@@ -4818,7 +4818,7 @@
 {"checked": "2026-12-13", "gone": true, "platform": "greenhouse", "slug": "adroll"}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 6, "platform": "greenhouse", "slug": "adswerveinc", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 5, "platform": "greenhouse", "slug": "advancedspace", "students": 0}
-{"brazil": 1, "checked": "2026-12-13", "jobs": 114, "name": "Advanced Technology Services", "platform": "greenhouse", "slug": "advancedtechnologyservices", "students": 0}
+{"brazil": 1, "checked": "2026-12-20", "jobs": 110, "name": "Advanced Technology Services", "platform": "greenhouse", "slug": "advancedtechnologyservices", "students": 0}
 {"checked": "2026-12-13", "gone": true, "platform": "greenhouse", "slug": "advertisementstrikeltd"}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 8, "platform": "greenhouse", "slug": "advertisingspecialtyinstitute", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 0, "platform": "greenhouse", "slug": "advocateconstruction", "students": 0}
@@ -4912,7 +4912,7 @@
 {"brazil": 0, "checked": "2026-12-13", "jobs": 7, "platform": "greenhouse", "slug": "ajboggs", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 0, "platform": "greenhouse", "slug": "akayshaenergy", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 21, "platform": "greenhouse", "slug": "akersystems", "students": 0}
-{"brazil": 1, "checked": "2026-12-13", "jobs": 32, "name": "Akido", "platform": "greenhouse", "slug": "akidolabs", "students": 0}
+{"brazil": 1, "checked": "2026-12-20", "jobs": 29, "name": "Akido", "platform": "greenhouse", "slug": "akidolabs", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 8, "platform": "greenhouse", "slug": "akko", "students": 0}
 {"checked": "2026-12-13", "gone": true, "platform": "greenhouse", "slug": "akoya"}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 43, "platform": "greenhouse", "slug": "akqa", "students": 0}

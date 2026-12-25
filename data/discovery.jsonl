@@ -778,7 +778,7 @@
 {"brazil": 0, "checked": "2026-12-11", "jobs": 5, "platform": "ashby", "slug": "chromatic", "students": 0}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "chronospherejobs"}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 8, "platform": "ashby", "slug": "cinder", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 11, "name": "Cint", "platform": "ashby", "slug": "cint", "students": 0}
+{"brazil": 0, "checked": "2026-12-25", "jobs": 10, "platform": "ashby", "slug": "cint", "students": 0}
 {"brazil": 0, "checked": "2026-12-10", "jobs": 2, "platform": "ashby", "slug": "circle", "students": 0}
 {"brazil": 0, "checked": "2026-12-10", "jobs": 9, "platform": "ashby", "slug": "circleback", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 13, "platform": "ashby", "slug": "circuithub", "students": 0}
@@ -815,7 +815,7 @@
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "cleric"}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 2, "platform": "ashby", "slug": "clerk", "students": 0}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "clerky"}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 228, "name": "ClickHouse", "platform": "ashby", "slug": "clickhouse", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 228, "name": "ClickHouse", "platform": "ashby", "slug": "clickhouse", "students": 0}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "clicklease"}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 50, "platform": "ashby", "slug": "clickup", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 7, "platform": "ashby", "slug": "climate-finance-solutions", "students": 0}
@@ -1083,7 +1083,7 @@
 {"brazil": 0, "checked": "2026-12-11", "jobs": 1, "platform": "ashby", "slug": "delfa", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 2, "platform": "ashby", "slug": "delian", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 9, "platform": "ashby", "slug": "deligo", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 79, "name": "Delinea", "platform": "ashby", "slug": "delinea", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 80, "name": "Delinea", "platform": "ashby", "slug": "delinea", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 11, "platform": "ashby", "slug": "deliveroo", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 15, "platform": "ashby", "slug": "delos-data", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 6, "platform": "ashby", "slug": "delphi", "students": 0}
@@ -1173,7 +1173,7 @@
 {"brazil": 0, "checked": "2026-12-11", "jobs": 25, "platform": "ashby", "slug": "droyd", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 15, "platform": "ashby", "slug": "dryft", "students": 0}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "dstlry"}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 4, "name": "DTACT", "platform": "ashby", "slug": "dtact", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 4, "name": "DTACT", "platform": "ashby", "slug": "dtact", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 69, "platform": "ashby", "slug": "dualentry", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 5, "platform": "ashby", "slug": "dubclub", "students": 0}
 {"brazil": 1, "checked": "2026-12-24", "jobs": 7, "name": "DuckDuckGo", "platform": "ashby", "slug": "duck-duck-go", "students": 0}
@@ -1251,7 +1251,7 @@
 {"brazil": 0, "checked": "2026-12-11", "jobs": 5, "platform": "ashby", "slug": "emergence-capital-partners", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 2, "platform": "ashby", "slug": "emidat", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 10, "platform": "ashby", "slug": "emora-health", "students": 0}
-{"brazil": 2, "checked": "2026-12-18", "jobs": 8, "name": "Empirical", "platform": "ashby", "slug": "empirical", "students": 0}
+{"brazil": 2, "checked": "2026-12-25", "jobs": 8, "name": "Empirical", "platform": "ashby", "slug": "empirical", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 4, "platform": "ashby", "slug": "empirical-security", "students": 0}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "empora"}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "empowerfinance"}
@@ -1344,7 +1344,7 @@
 {"brazil": 0, "checked": "2026-12-11", "jobs": 6, "platform": "ashby", "slug": "factor-eleven", "students": 0}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "factorhouse"}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 71, "platform": "ashby", "slug": "factory", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 2, "name": "Faculty Fellowship", "platform": "ashby", "slug": "faculty-fellowship", "students": 1}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 2, "name": "Faculty Fellowship", "platform": "ashby", "slug": "faculty-fellowship", "students": 1}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "fairing"}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 55, "platform": "ashby", "slug": "fal-ai", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 3, "platform": "ashby", "slug": "falconer", "students": 0}
@@ -1831,7 +1831,7 @@
 {"brazil": 0, "checked": "2026-12-11", "jobs": 16, "platform": "ashby", "slug": "homebase", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 0, "platform": "ashby", "slug": "homebot", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 8, "platform": "ashby", "slug": "homebound", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 5, "name": "Homera Health", "platform": "ashby", "slug": "homera-health", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 3, "name": "Homera Health", "platform": "ashby", "slug": "homera-health", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 5, "platform": "ashby", "slug": "homevision", "students": 0}
 {"brazil": 0, "checked": "2026-12-18", "jobs": 13, "platform": "ashby", "slug": "hone", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 5, "platform": "ashby", "slug": "honeybook", "students": 0}
@@ -1846,9 +1846,9 @@
 {"brazil": 0, "checked": "2026-12-18", "jobs": 2, "platform": "ashby", "slug": "hopper-inference", "students": 0}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "horizenlabs"}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 0, "platform": "ashby", "slug": "horizon", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 189, "name": "Horizon3", "platform": "ashby", "slug": "horizon3ai", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 179, "name": "Horizon3", "platform": "ashby", "slug": "horizon3ai", "students": 0}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "hospitalio"}
-{"brazil": 2, "checked": "2026-12-18", "jobs": 31, "name": "Hostinger", "platform": "ashby", "slug": "hostinger", "students": 0}
+{"brazil": 2, "checked": "2026-12-25", "jobs": 29, "name": "Hostinger", "platform": "ashby", "slug": "hostinger", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 4, "platform": "ashby", "slug": "hotplate", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 0, "platform": "ashby", "slug": "hotspexmedia", "students": 0}
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "howly"}
@@ -1893,7 +1893,7 @@
 {"brazil": 0, "checked": "2026-12-11", "jobs": 38, "platform": "ashby", "slug": "ibotta", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 6, "platform": "ashby", "slug": "icon", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 2, "platform": "ashby", "slug": "iddqd", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 41, "name": "Ideals", "platform": "ashby", "slug": "ideals", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 39, "name": "Ideals", "platform": "ashby", "slug": "ideals", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 2, "platform": "ashby", "slug": "ideogram", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 3, "platform": "ashby", "slug": "idler", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 4, "platform": "ashby", "slug": "ignite-reading", "students": 0}
@@ -2150,7 +2150,7 @@
 {"checked": "2026-12-11", "gone": true, "platform": "ashby", "slug": "kuru-labs"}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 0, "platform": "ashby", "slug": "kustomer", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 0, "platform": "ashby", "slug": "kyanhealth", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 16, "name": "Kyra", "platform": "ashby", "slug": "kyra", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 16, "name": "Kyra", "platform": "ashby", "slug": "kyra", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 16, "platform": "ashby", "slug": "labhouse", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 2, "platform": "ashby", "slug": "ladder", "students": 0}
 {"brazil": 0, "checked": "2026-12-11", "jobs": 8, "platform": "ashby", "slug": "laelaps", "students": 0}
@@ -2963,7 +2963,7 @@
 {"brazil": 0, "checked": "2026-12-12", "jobs": 7, "platform": "ashby", "slug": "paxoslabs", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "payabli"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 6, "platform": "ashby", "slug": "payflip", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 6, "name": "Paymentology", "platform": "ashby", "slug": "paymentology", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 7, "name": "Paymentology", "platform": "ashby", "slug": "paymentology", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 4, "platform": "ashby", "slug": "payrails", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "paysail"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 8, "platform": "ashby", "slug": "payscale", "students": 0}
@@ -3295,7 +3295,7 @@
 {"brazil": 0, "checked": "2026-12-12", "jobs": 2, "platform": "ashby", "slug": "realfast", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 1, "platform": "ashby", "slug": "realitydefender", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 4, "platform": "ashby", "slug": "realmalliance", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 8, "name": "Reap", "platform": "ashby", "slug": "reap", "students": 0}
+{"brazil": 0, "checked": "2026-12-25", "jobs": 5, "platform": "ashby", "slug": "reap", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 12, "platform": "ashby", "slug": "rebar", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 8, "platform": "ashby", "slug": "rebecca-school", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 1, "platform": "ashby", "slug": "rebel-space-technologies", "students": 0}
@@ -3747,7 +3747,7 @@
 {"brazil": 0, "checked": "2026-12-12", "jobs": 134, "platform": "ashby", "slug": "sondermind", "students": 0}
 {"checked": "2026-12-12", "gone": true, "platform": "ashby", "slug": "songpush"}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 5, "platform": "ashby", "slug": "sonio", "students": 0}
-{"brazil": 2, "checked": "2026-12-18", "jobs": 115, "name": "Sophos", "platform": "ashby", "slug": "sophos", "students": 0}
+{"brazil": 2, "checked": "2026-12-25", "jobs": 105, "name": "Sophos", "platform": "ashby", "slug": "sophos", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 2, "platform": "ashby", "slug": "sorare", "students": 0}
 {"brazil": 0, "checked": "2026-12-12", "jobs": 1, "platform": "ashby", "slug": "sorcerer", "students": 0}
 {"checked": "2026-12-18", "gone": true, "platform": "ashby", "slug": "soris"}
@@ -4198,7 +4198,7 @@
 {"brazil": 0, "checked": "2026-12-13", "jobs": 2, "platform": "ashby", "slug": "troveo", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 12, "platform": "ashby", "slug": "trovy", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 0, "platform": "ashby", "slug": "trucksmarter", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 195, "name": "True Talent Solutions Partners", "platform": "ashby", "slug": "true-talent-solutions-partners", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 196, "name": "True Talent Solutions Partners", "platform": "ashby", "slug": "true-talent-solutions-partners", "students": 0}
 {"brazil": 0, "checked": "2026-12-10", "jobs": 5, "platform": "ashby", "slug": "truelayer", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 4, "platform": "ashby", "slug": "truelinkfinancial", "students": 0}
 {"brazil": 7, "checked": "2026-12-24", "jobs": 60, "name": "Truelogic", "platform": "ashby", "slug": "truelogic", "students": 0}
@@ -5426,7 +5426,7 @@
 {"brazil": 0, "checked": "2026-12-24", "jobs": 20, "platform": "greenhouse", "slug": "awin", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 8, "platform": "greenhouse", "slug": "axiad", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 1, "platform": "greenhouse", "slug": "axial", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 12, "name": "Axicom", "platform": "greenhouse", "slug": "axicom", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 12, "name": "Axicom", "platform": "greenhouse", "slug": "axicom", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 31, "platform": "greenhouse", "slug": "axicorpfinancialservicesptyltd", "students": 0}
 {"brazil": 0, "checked": "2026-12-13", "jobs": 15, "platform": "greenhouse", "slug": "axiom", "students": 0}
 {"checked": "2026-12-13", "gone": true, "platform": "greenhouse", "slug": "axiomco"}
@@ -5867,7 +5867,7 @@
 {"brazil": 0, "checked": "2026-12-14", "jobs": 66, "platform": "greenhouse", "slug": "brph", "students": 0}
 {"brazil": 0, "checked": "2026-12-14", "jobs": 39, "platform": "greenhouse", "slug": "brunswickgroup", "students": 0}
 {"brazil": 0, "checked": "2026-12-14", "jobs": 12, "platform": "greenhouse", "slug": "bruntworkwear", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 14, "name": "Bryant Park Consulting", "platform": "greenhouse", "slug": "bryantparkconsulting", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 14, "name": "Bryant Park Consulting", "platform": "greenhouse", "slug": "bryantparkconsulting", "students": 0}
 {"checked": "2026-12-18", "gone": true, "platform": "greenhouse", "slug": "bryter"}
 {"brazil": 0, "checked": "2026-12-14", "jobs": 27, "platform": "greenhouse", "slug": "bseglobal", "students": 0}
 {"checked": "2026-12-14", "gone": true, "platform": "greenhouse", "slug": "bsr"}
@@ -7134,7 +7134,7 @@
 {"brazil": 0, "checked": "2026-12-14", "jobs": 8, "platform": "greenhouse", "slug": "entradatherapeutics", "students": 0}
 {"brazil": 0, "checked": "2026-12-14", "jobs": 0, "platform": "greenhouse", "slug": "entreehealth", "students": 0}
 {"checked": "2026-12-14", "gone": true, "platform": "greenhouse", "slug": "entrepreneurfirst"}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 17, "name": "Entrupy", "platform": "greenhouse", "slug": "entrupy", "students": 0}
+{"brazil": 1, "checked": "2026-12-25", "jobs": 17, "name": "Entrupy", "platform": "greenhouse", "slug": "entrupy", "students": 0}
 {"brazil": 0, "checked": "2026-12-14", "jobs": 4, "platform": "greenhouse", "slug": "enumerate", "students": 0}
 {"checked": "2026-12-18", "gone": true, "platform": "greenhouse", "slug": "envato"}
 {"brazil": 0, "checked": "2026-12-14", "jobs": 4, "platform": "greenhouse", "slug": "enveritas", "students": 0}
@@ -7366,7 +7366,7 @@
 {"checked": "2026-12-14", "gone": true, "platform": "greenhouse", "slug": "first"}
 {"brazil": 0, "checked": "2026-12-15", "jobs": 37, "platform": "greenhouse", "slug": "firstchairoperatingcompany", "students": 0}
 {"brazil": 0, "checked": "2026-12-15", "jobs": 3, "platform": "greenhouse", "slug": "firstconnectinsurance", "students": 0}
-{"brazil": 3, "checked": "2026-12-18", "jobs": 59, "name": "First Global Management Services, Inc.", "platform": "greenhouse", "slug": "firstglobalmanagementservicesinc", "students": 0}
+{"brazil": 3, "checked": "2026-12-25", "jobs": 59, "name": "First Global Management Services, Inc.", "platform": "greenhouse", "slug": "firstglobalmanagementservicesinc", "students": 0}
 {"brazil": 0, "checked": "2026-12-15", "jobs": 27, "platform": "greenhouse", "slug": "firsthand", "students": 0}
 {"checked": "2026-12-15", "gone": true, "platform": "greenhouse", "slug": "firstkeyhomes"}
 {"checked": "2026-12-15", "gone": true, "platform": "greenhouse", "slug": "firstlookmedia"}
@@ -7669,7 +7669,7 @@
 {"brazil": 0, "checked": "2026-12-15", "jobs": 54, "platform": "greenhouse", "slug": "geotab", "students": 0}
 {"brazil": 0, "checked": "2026-12-15", "jobs": 25, "platform": "greenhouse", "slug": "geotekoperationslimited", "students": 0}
 {"brazil": 0, "checked": "2026-12-15", "jobs": 18, "platform": "greenhouse", "slug": "getbuilt", "students": 0}
-{"brazil": 8, "checked": "2026-12-18", "jobs": 26, "name": "Getnet Platforms", "platform": "greenhouse", "slug": "getnetplatforms", "students": 2}
+{"brazil": 9, "checked": "2026-12-25", "jobs": 26, "name": "Getnet Platforms", "platform": "greenhouse", "slug": "getnetplatforms", "students": 2}
 {"checked": "2026-12-15", "gone": true, "platform": "greenhouse", "slug": "getprospa"}
 {"checked": "2026-12-15", "gone": true, "platform": "greenhouse", "slug": "getsafe"}
 {"checked": "2026-12-15", "gone": true, "platform": "greenhouse", "slug": "getshogun"}
@@ -8487,7 +8487,7 @@
 {"brazil": 0, "checked": "2026-12-15", "jobs": 10, "platform": "greenhouse", "slug": "jomboymedia", "students": 0}
 {"checked": "2026-12-18", "gone": true, "platform": "greenhouse", "slug": "joonko"}
 {"brazil": 0, "checked": "2026-12-15", "jobs": 9, "platform": "greenhouse", "slug": "jordanparkgroup", "students": 0}
-{"brazil": 9, "checked": "2026-12-18", "jobs": 9, "name": "Jornada Stone - Tecnologia - Engenharia", "platform": "greenhouse", "slug": "jornadatecnologiaengenharia", "students": 0}
+{"brazil": 10, "checked": "2026-12-25", "jobs": 10, "name": "Jornada Stone - Tecnologia - Engenharia", "platform": "greenhouse", "slug": "jornadatecnologiaengenharia", "students": 0}
 {"brazil": 0, "checked": "2026-12-15", "jobs": 10, "platform": "greenhouse", "slug": "joskoasp", "students": 0}
 {"brazil": 0, "checked": "2026-12-15", "jobs": 7, "platform": "greenhouse", "slug": "journey", "students": 0}
 {"checked": "2026-12-15", "gone": true, "platform": "greenhouse", "slug": "journeyfoods"}
@@ -9312,7 +9312,7 @@
 {"brazil": 0, "checked": "2026-12-16", "jobs": 6, "platform": "greenhouse", "slug": "mntn", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 4, "platform": "greenhouse", "slug": "mobentertainment", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "mobi"}
-{"brazil": 5, "checked": "2026-12-18", "jobs": 7, "name": "Mobiauto", "platform": "greenhouse", "slug": "mobiauto", "students": 0}
+{"brazil": 5, "checked": "2026-12-25", "jobs": 6, "name": "Mobiauto", "platform": "greenhouse", "slug": "mobiauto", "students": 0}
 {"brazil": 2, "checked": "2026-12-24", "jobs": 9, "name": "Mobiik", "platform": "greenhouse", "slug": "mobiik", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 31, "platform": "greenhouse", "slug": "mobileanesthesiologists", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "mobilecoin"}
@@ -9910,7 +9910,7 @@
 {"brazil": 1, "checked": "2026-12-24", "jobs": 33, "name": "OpenFX", "platform": "greenhouse", "slug": "openfx", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "openly"}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "openmesh"}
-{"brazil": 4, "checked": "2026-12-18", "jobs": 15, "name": "OpenMined", "platform": "greenhouse", "slug": "openmined", "students": 0}
+{"brazil": 4, "checked": "2026-12-25", "jobs": 16, "name": "OpenMined", "platform": "greenhouse", "slug": "openmined", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "openphone"}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 27, "platform": "greenhouse", "slug": "opensesame", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 13, "platform": "greenhouse", "slug": "openspace", "students": 0}
@@ -10601,7 +10601,7 @@
 {"checked": "2026-12-18", "gone": true, "platform": "greenhouse", "slug": "quiltllc"}
 {"brazil": 1, "checked": "2026-12-23", "jobs": 149, "name": "Quince", "platform": "greenhouse", "slug": "quince", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 1, "platform": "greenhouse", "slug": "quinnevansapplications", "students": 0}
-{"brazil": 2, "checked": "2026-12-18", "jobs": 29, "name": "QuinStreet", "platform": "greenhouse", "slug": "quinstreet", "students": 0}
+{"brazil": 2, "checked": "2026-12-25", "jobs": 26, "name": "QuinStreet", "platform": "greenhouse", "slug": "quinstreet", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "quip"}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "quiqinc"}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 9, "platform": "greenhouse", "slug": "quisitivejobs", "students": 0}
@@ -10816,7 +10816,7 @@
 {"brazil": 0, "checked": "2026-12-16", "jobs": 3, "platform": "greenhouse", "slug": "rexfordindustrial", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 2, "platform": "greenhouse", "slug": "reynoldsorthodontics", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 20, "platform": "greenhouse", "slug": "rfsmart", "students": 0}
-{"brazil": 3, "checked": "2026-12-18", "jobs": 16, "name": "R/GA Careers Page", "platform": "greenhouse", "slug": "rga", "students": 0}
+{"brazil": 3, "checked": "2026-12-25", "jobs": 15, "name": "R/GA Careers Page", "platform": "greenhouse", "slug": "rga", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "rheaply"}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 9, "platform": "greenhouse", "slug": "rheoengineering", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "rhino"}
@@ -11148,7 +11148,7 @@
 {"brazil": 0, "checked": "2026-12-16", "jobs": 2, "platform": "greenhouse", "slug": "serinocoyne", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "serotonin"}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 7, "platform": "greenhouse", "slug": "sertis", "students": 0}
-{"brazil": 8, "checked": "2026-12-18", "jobs": 8, "name": "Sertrading", "platform": "greenhouse", "slug": "sertradingsa", "students": 1}
+{"brazil": 8, "checked": "2026-12-25", "jobs": 8, "name": "Sertrading", "platform": "greenhouse", "slug": "sertradingsa", "students": 1}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 7, "platform": "greenhouse", "slug": "servicechampions", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 0, "platform": "greenhouse", "slug": "serviceexpertsllc", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "servicemax"}
@@ -11275,7 +11275,7 @@
 {"brazil": 0, "checked": "2026-12-16", "jobs": 3, "platform": "greenhouse", "slug": "simula", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 0, "platform": "greenhouse", "slug": "simulamet", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 0, "platform": "greenhouse", "slug": "simulauib", "students": 0}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 1, "name": "SINAI Technologies Inc.", "platform": "greenhouse", "slug": "sinaitechnologiesinc", "students": 0}
+{"brazil": 2, "checked": "2026-12-25", "jobs": 2, "name": "SINAI Technologies Inc.", "platform": "greenhouse", "slug": "sinaitechnologiesinc", "students": 0}
 {"checked": "2026-12-10", "gone": true, "platform": "greenhouse", "slug": "sinch"}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "singleops"}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "singlesprout"}
@@ -12040,7 +12040,7 @@
 {"brazil": 0, "checked": "2026-12-16", "jobs": 21, "platform": "greenhouse", "slug": "thrivemarket", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 71, "platform": "greenhouse", "slug": "thtbc", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "thumbtack"}
-{"brazil": 1, "checked": "2026-12-18", "jobs": 40, "name": "Thunes", "platform": "greenhouse", "slug": "thunes", "students": 0}
+{"brazil": 0, "checked": "2026-12-25", "jobs": 39, "platform": "greenhouse", "slug": "thunes", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 22, "platform": "greenhouse", "slug": "tia", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 91, "platform": "greenhouse", "slug": "tide", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 6, "platform": "greenhouse", "slug": "tidewatertech", "students": 0}
@@ -12386,7 +12386,7 @@
 {"brazil": 0, "checked": "2026-12-16", "jobs": 0, "platform": "greenhouse", "slug": "utahtitleloansinc", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "utilityapi"}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 3, "platform": "greenhouse", "slug": "utilityprofit", "students": 0}
-{"brazil": 5, "checked": "2026-12-18", "jobs": 46, "name": "Indeed", "platform": "greenhouse", "slug": "utt", "students": 0}
+{"brazil": 5, "checked": "2026-12-25", "jobs": 54, "name": "Indeed", "platform": "greenhouse", "slug": "utt", "students": 0}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 2, "platform": "greenhouse", "slug": "uvimco", "students": 0}
 {"checked": "2026-12-16", "gone": true, "platform": "greenhouse", "slug": "vac"}
 {"brazil": 0, "checked": "2026-12-16", "jobs": 0, "platform": "greenhouse", "slug": "vacasa", "students": 0}

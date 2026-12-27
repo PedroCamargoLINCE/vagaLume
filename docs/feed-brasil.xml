@@ -4,8 +4,64 @@
   <link href="https://pedrocamargolince.github.io/vagaLume/"/>
   <link rel="self" href="https://pedrocamargolince.github.io/vagaLume/feed-brasil.xml"/>
   <id>https://pedrocamargolince.github.io/vagaLume/feed-brasil.xml</id>
-  <updated>2026-12-26T12:00:00Z</updated>
+  <updated>2026-12-27T12:00:00Z</updated>
   <author><name>vagaLume</name></author>
+  <entry>
+    <title>Junior Product Manager - Patient Experience — Bask Health</title>
+    <link href="https://apply.workable.com/bask-health-1/j/B2F5B4A286/apply"/>
+    <id>urn:vagalume:9eff80135233ecbf</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>Bask Health · Remote in USA</summary>
+  </entry>
+  <entry>
+    <title>Junior Full Stack Engineer - Merchant Tools — Bask Health</title>
+    <link href="https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply"/>
+    <id>urn:vagalume:fc7306c17ad82758</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>Bask Health · Remote in USA</summary>
+  </entry>
+  <entry>
+    <title>Junior Backend Engineer - Platform — Bask Health</title>
+    <link href="https://apply.workable.com/bask-health-1/j/1A2C5E6D86/apply"/>
+    <id>urn:vagalume:4b2a96b86874e6ca</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>Bask Health · Remote in USA</summary>
+  </entry>
+  <entry>
+    <title>Junior Backend Engineer — Bask Health</title>
+    <link href="https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply"/>
+    <id>urn:vagalume:385ab34108f3a698</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>Bask Health · Remote in USA</summary>
+  </entry>
+  <entry>
+    <title>IT Intern - Software Development — Publishers Circulation Fulfillment</title>
+    <link href="https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470"/>
+    <id>urn:vagalume:8ed0c78a873b3e49</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>Publishers Circulation Fulfillment · Remote in USA</summary>
+  </entry>
+  <entry>
+    <title>Estágio Contábil — Grupo Moura</title>
+    <link href="https://grupomoura.gupy.io/job/eyJqb2JJZCI6MTI3ODU1NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
+    <id>urn:vagalume:8d1f340b68fee50d</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>Grupo Moura · Belo Jardim, Pernambuco, Brazil (on-site) · prazo 2027-01-03</summary>
+  </entry>
+  <entry>
+    <title>Estagiário(a) de Pós-Vendas - Nível Técnico | Qualidade - Itapissuma — CBA</title>
+    <link href="https://cba.gupy.io/job/eyJqb2JJZCI6MTMwNzYyMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
+    <id>urn:vagalume:3ab53f1908f8673a</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>CBA · Itapissuma, Pernambuco, Brazil (on-site) · prazo 2027-02-25</summary>
+  </entry>
+  <entry>
+    <title>ESTAGIÁRIO(A) DE PEDAGOGIA - NÚCLEO SUL — ORGANIZACAO EDUCACIONAL FARIAS BRITO LTDA</title>
+    <link href="https://fariasbrito.gupy.io/job/eyJqb2JJZCI6MTMwNTU0NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
+    <id>urn:vagalume:66c094663f3f0ec0</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>ORGANIZACAO EDUCACIONAL FARIAS BRITO LTDA · Fortaleza, Ceará, Brazil (on-site) · prazo 2027-02-16</summary>
+  </entry>
   <entry>
     <title>Software Engineer 1 New Grad - Technology — College Board</title>
     <link href="https://collegeboard.wd1.myworkdayjobs.com/CBCareers/job/Remote---USA/Engineer-I_REQ002494"/>
@@ -35,6 +91,20 @@
     <summary>Siemens · Remote in USA</summary>
   </entry>
   <entry>
+    <title>Research Intern - Machine Learning for Power Systems (Spring 2027) — Siemens</title>
+    <link href="https://siemens.avature.net/en_US/externaljobs/JobDetail/530521"/>
+    <id>urn:vagalume:676625b4b7df93ee</id>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <summary>Siemens · Remote in USA</summary>
+  </entry>
+  <entry>
+    <title>Research Intern - Machine Learning for Electronics Design Automation (Spring 2027) — Siemens</title>
+    <link href="https://siemens.avature.net/en_US/externaljobs/JobDetail/530520"/>
+    <id>urn:vagalume:deb1d4886cdfd71c</id>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <summary>Siemens · Remote in USA</summary>
+  </entry>
+  <entry>
     <title>Planning Student Program Intern - Data Analytics — Stellantis</title>
     <link href="https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300"/>
     <id>urn:vagalume:031742602d10accc</id>
@@ -45,6 +115,20 @@
     <title>North America Planning Student Program Intern - Feature Planning — Stellantis</title>
     <link href="https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200"/>
     <id>urn:vagalume:32fd7a060911fd59</id>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <summary>Stellantis · Auburn Hills, MI</summary>
+  </entry>
+  <entry>
+    <title>Infrastructure &amp; Security Software Engineer Intern, Electronic Board Systems — Siemens</title>
+    <link href="https://go.vansh.nyc/29m?s=y"/>
+    <id>urn:vagalume:f29841c3dd898ff7</id>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <summary>Siemens · Remote United States</summary>
+  </entry>
+  <entry>
+    <title>Brands Student Program Intern - Jeep — Stellantis</title>
+    <link href="https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500"/>
+    <id>urn:vagalume:f1764a388269f27f</id>
     <updated>2026-12-26T12:00:00Z</updated>
     <summary>Stellantis · Auburn Hills, MI</summary>
   </entry>
@@ -63,11 +147,25 @@
     <summary>DwyerOmega · Remote in USA · $26–31/hr</summary>
   </entry>
   <entry>
+    <title>Software Development Intern - Simulation and Test Solutions — Siemens</title>
+    <link href="https://siemens.avature.net/en_US/externaljobs/JobDetail/531928"/>
+    <id>urn:vagalume:963754c3711ebc3a</id>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <summary>Siemens · Remote in USA · $18–50/hr</summary>
+  </entry>
+  <entry>
     <title>MJV Bootcamp | AI Builders — MJV INNOVATION</title>
     <link href="https://himalayas.app/companies/mjv-innovation/jobs/mjv-bootcamp-ai-builders"/>
     <id>urn:vagalume:c490fc192c76010f</id>
     <updated>2026-12-25T12:00:00Z</updated>
     <summary>MJV INNOVATION · Brazil (remote)</summary>
+  </entry>
+  <entry>
+    <title>Infrastructure &amp; Security Software Engineer Intern - Electronic Board Systems — Siemens</title>
+    <link href="https://siemens.avature.net/en_US/externaljobs/JobDetail/532871"/>
+    <id>urn:vagalume:0a7be97ed489cf78</id>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <summary>Siemens · Remote in USA · $18–50/hr</summary>
   </entry>
   <entry>
     <title>Estágio em IA (Automações e Agentes) — Líber</title>
@@ -96,334 +194,5 @@
     <id>urn:vagalume:802036d1f9989cb2</id>
     <updated>2026-12-25T12:00:00Z</updated>
     <summary>Otis · LOC6007: R. MARQUES DE QUELUZ, N° 37, Bahia, Salvador, 41740-170 Brazil</summary>
-  </entry>
-  <entry>
-    <title>Vara Única da Comarca de Muqui — TRIBUNAL DE JUSTICA DO ESTADO DO ESPIRITO SANTO</title>
-    <link href="https://carreiras.iel.org.br/ES/vaga/vagas-destinadas-a-aprendizagem-de-cursos/33149/vara-unica-da-comarca-de-muqui"/>
-    <id>urn:vagalume:c0143029ee7986b7</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>TRIBUNAL DE JUSTICA DO ESTADO DO ESPIRITO SANTO · Mimoso Do Sul, ES, Brazil (on-site) · R$1,100/mo</summary>
-  </entry>
-  <entry>
-    <title>Vaga de estágio técnico em mecatrônica — ORTOPEDIA ESPECIAL</title>
-    <link href="https://carreiras.iel.org.br/PE/vaga/estagio/34149/vaga-de-estagio-tecnico-em-mecatronica"/>
-    <id>urn:vagalume:8e0abd96a704efa0</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>ORTOPEDIA ESPECIAL · Recife, PE, Brazil (on-site)</summary>
-  </entry>
-  <entry>
-    <title>Social Media Management Intern — Web Redefine</title>
-    <link href="https://himalayas.app/companies/web-redefine/jobs/social-media-management-intern"/>
-    <id>urn:vagalume:d7d4b48510dae77d</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Web Redefine · Worldwide (remote)</summary>
-  </entry>
-  <entry>
-    <title>Secretaria Inteligente Regional da Comarca de Montanha e Mucurici — TRIBUNAL DE JUSTICA DO ESTADO DO ESPIRITO SANTO</title>
-    <link href="https://carreiras.iel.org.br/ES/vaga/vagas-destinadas-a-aprendizagem-de-cursos/33136/secretaria-inteligente-regional-da-comarca-de-montanha-e-mucurici"/>
-    <id>urn:vagalume:abcae3a984a06b18</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>TRIBUNAL DE JUSTICA DO ESTADO DO ESPIRITO SANTO · Montanha, ES, Brazil (on-site) · R$1,100/mo</summary>
-  </entry>
-  <entry>
-    <title>Sales Management Intern — Web Redefine</title>
-    <link href="https://himalayas.app/companies/web-redefine/jobs/sales-management-intern"/>
-    <id>urn:vagalume:644083a31b62a109</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Web Redefine · Worldwide (remote)</summary>
-  </entry>
-  <entry>
-    <title>Programa de Estágio Sicredi Integração MT/AP/PA — Sicredi</title>
-    <link href="https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNzU2MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:84a94a88753e4208</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Sicredi · Rondonópolis, Mato Grosso, Brazil (on-site) · prazo 2027-01-18</summary>
-  </entry>
-  <entry>
-    <title>Pessoa Estagiária de Auditoria (Cursando Nível Médio) — ALLOS</title>
-    <link href="https://carreirasallos.gupy.io/job/eyJqb2JJZCI6MTMwNzIyNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:078a156287a14dca</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>ALLOS · Belém, Pará, Brazil (on-site) · prazo 2027-02-01</summary>
-  </entry>
-  <entry>
-    <title>Pessoa Estagiária Comercial — ALLOS</title>
-    <link href="https://carreirasallos.gupy.io/job/eyJqb2JJZCI6MTMwNzQ2NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:26e945e5bc71ff98</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>ALLOS · Niterói, Rio de Janeiro, Brazil (on-site) · prazo 2027-02-21</summary>
-  </entry>
-  <entry>
-    <title>INTERN | INTER SHOP GLOBAL — Banco Inter</title>
-    <link href="https://boards.greenhouse.io/inter/jobs/4764291005?gh_jid=4764291005"/>
-    <id>urn:vagalume:f762d9337a86e6db</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Banco Inter · Belo Horizonte, MG</summary>
-  </entry>
-  <entry>
-    <title>Fisioterapeuta — PRECORDIS LTDA</title>
-    <link href="https://carreiras.iel.org.br/MG/vaga/estagio/33946/fisioterapeuta"/>
-    <id>urn:vagalume:2a5615e742072dd1</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>PRECORDIS LTDA · Belo Horizonte, MG, Brazil (on-site) · R$1,300/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio Técnico em Mecânica — Grupo Moura</title>
-    <link href="https://grupomoura.gupy.io/job/eyJqb2JJZCI6MTI5Mzc3NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:19f9a02a1ade51c2</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Grupo Moura · Itapetininga, São Paulo, Brazil (on-site) · prazo 2027-01-03</summary>
-  </entry>
-  <entry>
-    <title>Estágio Técnico — Grupo Moura</title>
-    <link href="https://grupomoura.gupy.io/job/eyJqb2JJZCI6MTI5NzYxNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:cd0ac100d28a643d</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Grupo Moura · Belo Jardim, Pernambuco, Brazil (on-site) · prazo 2027-01-03</summary>
-  </entry>
-  <entry>
-    <title>Estágio Recuperação de Crédito - Sede Rolante/RS - Sicredi Caminho das Águas — Sicredi</title>
-    <link href="https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNzQyNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:71217502f0561ef3</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Sicredi · Rolante, Rio Grande do Sul, Brazil (on-site) · R$1,294/mo · prazo 2027-02-21</summary>
-  </entry>
-  <entry>
-    <title>Estágio Obrigatório de Medicina Veterinária | Belo Horizonte — Mais Pet Planos Veterinários</title>
-    <link href="https://vagasmaispetoficial.gupy.io/job/eyJqb2JJZCI6MTMwNzUzODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:c3bbdc227080ac71</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Mais Pet Planos Veterinários · Belo Horizonte, Minas Gerais, Brazil (on-site) · prazo 2027-02-28</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Psicologia — Empresa confidencial</title>
-    <link href="https://www.superestagios.com.br/index/vagasEstagioDestaque.php?i=MzMxNzA0QEBOb25l"/>
-    <id>urn:vagalume:7b007a6ab21136c0</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Empresa confidencial · São Luís, MA, Brazil (on-site) · R$1,250/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Pessoas e Cultura — QCA</title>
-    <link href="https://qca.gupy.io/job/eyJqb2JJZCI6MTMwNzQwMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:43be077289d43170</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>QCA · Recife, Pernambuco, Brazil (hybrid) · prazo 2027-02-21</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Nutrição — Empresa confidencial</title>
-    <link href="https://www.superestagios.com.br/index/vagasEstagioDestaque.php?i=MzMyMzEyQEBOb25l"/>
-    <id>urn:vagalume:3cfde16e0054141b</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Empresa confidencial · Aracaju, SE, Brazil (on-site) · R$700/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Marketing | Vaga Afirmativa para mulheres - SOLENIS — Michael Page | Enterprise Solutions 2</title>
-    <link href="https://pageoutsourcingbr.gupy.io/job/eyJqb2JJZCI6MTMwNzM1MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:043211a9f69200e2</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Michael Page | Enterprise Solutions 2 · São Paulo, São Paulo, Brazil (hybrid) · prazo 2027-01-11</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Marketing - Grupo ACO — Nube</title>
-    <link href="https://nubevagasefetivas.gupy.io/job/eyJqb2JJZCI6MTMwNzM2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:46af7ea3fac8c268</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Nube · Jacareí, São Paulo, Brazil (on-site) · R$1,800/mo · prazo 2027-02-21</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Marketing — GAB &amp; HEC LTDA</title>
-    <link href="https://portal.ciee.org.br/quero-uma-vaga/?codigoVaga=6319683"/>
-    <id>urn:vagalume:638e4e9b4101d22b</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>GAB &amp; HEC LTDA · Vila Velha, ES, Brazil · R$900–1,200/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Informática — DATAPREV</title>
-    <link href="https://portal.ciee.org.br/quero-uma-vaga/?codigoVaga=6334331"/>
-    <id>urn:vagalume:c9e4f26d25fe33d1</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>DATAPREV · Rio de Janeiro, RJ, Brazil · R$1,576/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Ensino Fundamental/Ensino Médio — CASA DAS MOLAS</title>
-    <link href="https://carreiras.iel.org.br/AL/vaga/estagio/34094/estagio-em-ensino-fundamental-ensino-medio"/>
-    <id>urn:vagalume:6d89fbbe36754ebb</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>CASA DAS MOLAS · Arapiraca, AL, Brazil (on-site) · R$600/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Elétrica-Eletrônica — ARTVIDEO JMG</title>
-    <link href="https://portal.ciee.org.br/quero-uma-vaga/?codigoVaga=6334341"/>
-    <id>urn:vagalume:dd16002499bbae00</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>ARTVIDEO JMG · Aracaju, SE, Brazil · R$700/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Dados e Soluções em Auditoria Interna — XP Inc.</title>
-    <link href="https://job-boards.greenhouse.io/xpinc/jobs/8934810002"/>
-    <id>urn:vagalume:9e8b7c69284ba694</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>XP Inc. · São Paulo, SP</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Construção Civil — DATAPREV</title>
-    <link href="https://portal.ciee.org.br/quero-uma-vaga/?codigoVaga=6334329"/>
-    <id>urn:vagalume:9a7e23a166ac96db</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>DATAPREV · Rio de Janeiro, RJ, Brazil · R$1,576/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Administrativa — ECN CERTIFICADORA</title>
-    <link href="https://portal.ciee.org.br/quero-uma-vaga/?codigoVaga=6334351"/>
-    <id>urn:vagalume:1a850ac352a695b9</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>ECN CERTIFICADORA · Salvador, BA, Brazil · R$800/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio - Superior ou Técnico em Administração/ Marketing/ Processos Gerenciais. — Empresa não informada (IEL)</title>
-    <link href="https://carreiras.iel.org.br/PE/vaga/estagio/34150/estagio-superior-ou-tecnico-em-administracao-marketing-processos-gerenciais"/>
-    <id>urn:vagalume:76161e22e7755623</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Empresa não informada (IEL) · Recife, PE, Brazil (on-site) · R$1,000/mo</summary>
-  </entry>
-  <entry>
-    <title>Estágio - Superior em Direito — Empresa não informada (IEL)</title>
-    <link href="https://carreiras.iel.org.br/PE/vaga/estagio/34151/estagio-superior-em-direito"/>
-    <id>urn:vagalume:8bf632ddab8a9f03</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Empresa não informada (IEL) · Recife, PE, Brazil (on-site) · R$1,351/mo</summary>
-  </entry>
-  <entry>
-    <title>Estagiário(a) Jurídico Contencioso| Holding — Grupo Iter</title>
-    <link href="https://grupoiter.gupy.io/job/eyJqb2JJZCI6MTMwNzQ3NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:d4f213513b20d991</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Grupo Iter · Rio de Janeiro, Rio de Janeiro, Brazil (hybrid) · prazo 2027-02-22</summary>
-  </entry>
-  <entry>
-    <title>Estagiário(a) Greenzone/funcional - seg a sex 16h às 21h + Escalas(Sáb) - Greenlife Moema — Greenlife Academias</title>
-    <link href="https://vemsergreen.gupy.io/job/eyJqb2JJZCI6MTMwNzU1NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:e6ad03ec0a790240</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Greenlife Academias · São Paulo, São Paulo, Brazil (on-site) · prazo 2027-02-22</summary>
-  </entry>
-  <entry>
-    <title>Estagiário(a) em Direito - Tributário — TozziniFreire Advogados</title>
-    <link href="https://tozzinifreire.gupy.io/job/eyJqb2JJZCI6MTMwNzQxNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:388e08dde871b98d</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>TozziniFreire Advogados · Porto Alegre, Rio Grande do Sul, Brazil (hybrid) · prazo 2027-02-21</summary>
-  </entry>
-  <entry>
-    <title>Estagiário(a) de Pré-Exame/Atendimento Leiria - Unidade Messejana — Hospital de Olhos Leiria de Andrade</title>
-    <link href="https://leiriadeandrade.gupy.io/job/eyJqb2JJZCI6MTMwNzQ1OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:edfe9edace236d90</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Hospital de Olhos Leiria de Andrade · Fortaleza, Ceará, Brazil (on-site) · R$600/mo · prazo 2027-02-21</summary>
-  </entry>
-  <entry>
-    <title>Estagiário(a) de Musculação - Seg a Sex 6h as 11h + Escalas (Sab ou Dom) - Greenlife Moema — Greenlife Academias</title>
-    <link href="https://vemsergreen.gupy.io/job/eyJqb2JJZCI6MTMwNjM5ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:1d576c4b80f5c92f</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Greenlife Academias · São Paulo, São Paulo, Brazil (on-site) · prazo 2027-02-19</summary>
-  </entry>
-  <entry>
-    <title>Estagiário(a) de Educação Física - Nova Iguaçu — Silva Gym</title>
-    <link href="https://silvagym.gupy.io/job/eyJqb2JJZCI6MTMwNzM2MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:7a7d8c11728e1f00</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Silva Gym · Nova Iguaçu, Rio de Janeiro, Brazil (on-site) · prazo 2027-01-29</summary>
-  </entry>
-  <entry>
-    <title>Estagiário(a) de Direito | PI &amp; Digital | POA — Silveiro Advogados</title>
-    <link href="https://silveiroadvogados.gupy.io/job/eyJqb2JJZCI6MTMwNzQ2NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:85a067e14e2290bc</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Silveiro Advogados · Porto Alegre, Rio Grande do Sul, Brazil (hybrid) · prazo 2027-02-05</summary>
-  </entry>
-  <entry>
-    <title>Estagiário(a) Célula Exportação — Louis Dreyfus Company</title>
-    <link href="https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000168802997"/>
-    <id>urn:vagalume:c00e231378cf6a52</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Louis Dreyfus Company · Santos, SP, Brazil</summary>
-  </entry>
-  <entry>
-    <title>Estagiário em Segurança da Informação — Sabium Sistemas</title>
-    <link href="https://sabiumcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwNzM3NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:1d01652cd3e652f7</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Sabium Sistemas · Maringá, Paraná, Brazil (on-site) · prazo 2027-02-23</summary>
-  </entry>
-  <entry>
-    <title>Estagiário de sistemas de informação — FINDES - FINDES</title>
-    <link href="https://carreiras.iel.org.br/ES/vaga/vagas-destinadas-a-aprendizagem-de-cursos/34148/estagiario-de-sistemas-de-informacao"/>
-    <id>urn:vagalume:575c3b682aea1fcd</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>FINDES - FINDES · Vitória, ES, Brazil (on-site)</summary>
-  </entry>
-  <entry>
-    <title>Estagiário de PD&amp;I — IBASA</title>
-    <link href="https://ibasa.gupy.io/job/eyJqb2JJZCI6MTMwNTkxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:39bf68108304930f</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>IBASA · Porto Alegre, Rio Grande do Sul, Brazil (on-site) · prazo 2027-03-31</summary>
-  </entry>
-  <entry>
-    <title>Estagiário de Operações - São Paulo/SP — Alqia</title>
-    <link href="https://alqia.gupy.io/job/eyJqb2JJZCI6MTMwNzMyNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:7d29664555c5d369</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Alqia · São Paulo, São Paulo, Brazil (on-site) · prazo 2027-04-05</summary>
-  </entry>
-  <entry>
-    <title>Estagiário de Operações - Maceió/AL — Alqia</title>
-    <link href="https://alqia.gupy.io/job/eyJqb2JJZCI6MTMwNjM5MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:6af1e998345220e4</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Alqia · Maceió, Alagoas, Brazil (on-site) · prazo 2027-04-12</summary>
-  </entry>
-  <entry>
-    <title>Estagiário de Farmácia - Monte Castelo — Farmácias Pague Menos</title>
-    <link href="https://paguemenosextrafarma.gupy.io/job/eyJqb2JJZCI6MTMwNzUzNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:b0c5930cbd75bfc9</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Farmácias Pague Menos · Fortaleza, Ceará, Brazil (on-site) · prazo 2026-12-30</summary>
-  </entry>
-  <entry>
-    <title>Estagiário De Atendimento Call Center — GRUPO DDM COBRANCA, CREDITO E CONTACT CENTER LTDA</title>
-    <link href="https://vagas.solides.com.br/vaga/970594"/>
-    <id>urn:vagalume:ef9052a9628b96f0</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>GRUPO DDM COBRANCA, CREDITO E CONTACT CENTER LTDA · São Paulo, São Paulo, Brazil (on-site) · R$1,300/mo</summary>
-  </entry>
-  <entry>
-    <title>ESTAGIÁRIO - Obras e Manutenção | Administrativo — Tecban</title>
-    <link href="https://tecban.gupy.io/job/eyJqb2JJZCI6MTMwMTU1MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:266ccfb518bb9a69</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Tecban · São Paulo, São Paulo, Brazil (on-site) · prazo 2027-02-08</summary>
-  </entry>
-  <entry>
-    <title>Estagiário — Grupo Sabin</title>
-    <link href="https://gruposabin.gupy.io/job/eyJqb2JJZCI6MTMwNTI5OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="/>
-    <id>urn:vagalume:0771a181ff5278f7</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Grupo Sabin · Campinas, São Paulo, Brazil (on-site) · prazo 2027-02-16</summary>
-  </entry>
-  <entry>
-    <title>ESTAGIO DP - CSC — KALT REFRIGERAÇÃO</title>
-    <link href="https://vagas.solides.com.br/vaga/970711"/>
-    <id>urn:vagalume:4c9ab3baed299e2c</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>KALT REFRIGERAÇÃO · Várzea Grande, Mato Grosso, Brazil (on-site)</summary>
-  </entry>
-  <entry>
-    <title>ESTAGIARIO (A) - Processos de Qualidade — Louis Dreyfus Company</title>
-    <link href="https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000168880799"/>
-    <id>urn:vagalume:7d512f72335d8c8a</id>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <summary>Louis Dreyfus Company · Varginha, MG, Brazil</summary>
   </entry>
 </feed>
